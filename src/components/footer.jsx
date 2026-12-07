@@ -22,12 +22,6 @@ const Footer = () => {
           role="region"
           aria-label="Our Sponsors"
         >
-          <div className="text-center mb-10 md:mb-16 relative z-10">
-            <h4 className="inline-block px-4 py-1.5 rounded-full border border-blue-500/20 bg-blue-500/5 text-blue-400 text-[10px] font-bold uppercase tracking-[0.3em]">
-              Sponsorlarımız & Partnerlerimiz
-            </h4>
-          </div>
-
           <Swiper
             modules={[Autoplay, Navigation]}
             spaceBetween={20}

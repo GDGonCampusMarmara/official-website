@@ -37,7 +37,6 @@ function App() {
     <Router>
       <div className="bg-[#0a0d14] min-h-screen text-white selection:bg-blue-500/30">
         <main id="main-content">
-          {/* TÜM BURAYI SUSPENSE İÇİNE ALDIK */}
           <Suspense fallback={<Loading />}>
             <Routes>
               <Route path="/" element={<HomePage />} />
