@@ -166,7 +166,7 @@ const Team = () => {
       </div>
 
       <div
-        className="hidden md:grid max-w-screen-xl mx-auto grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 md:gap-12 lg:gap-16 justify-items-center"
+        className="hidden md:grid max-w-7xl mx-auto grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 md:gap-12 lg:gap-16 justify-items-center"
         role="list"
         aria-label="Team Members"
       >
