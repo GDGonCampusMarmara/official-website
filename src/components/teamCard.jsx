@@ -25,7 +25,7 @@ function GoogleAvatar({ photo = null, name }) {
     .toUpperCase();
 
   return (
-    <div className="rounded-full p-[3px] w-[76px] h-[76px] bg-white-500">
+    <div className="rounded-full p-0.75 w-19 h-19 bg-white-500">
       <div className="w-full h-full rounded-full overflow-hidden bg-white flex items-center justify-center">
         {photo ? (
           <img
@@ -56,7 +56,7 @@ const TeamCard = ({ member }) => {
 
   return (
     <div
-      className="relative bg-white rounded-2xl px-6 py-7 flex flex-col items-center gap-3 w-[230px]"
+      className="relative bg-white rounded-2xl px-6 py-7 flex flex-col items-center gap-3 w-57.5"
       style={{
         transition:
           "box-shadow 0.35s cubic-bezier(0.34,1.56,0.64,1), transform 0.35s cubic-bezier(0.34,1.56,0.64,1)",
@@ -76,19 +76,19 @@ const TeamCard = ({ member }) => {
         <h3 className="text-gray-900 font-bold text-base leading-snug font-['Google_Sans']">
           {member.name}
         </h3>
-        <span className="inline-block mt-1 text-white text-xs font-semibold px-3 py-0.5 rounded-full bg-gradient-to-r from-blue-500 to-green-500 tracking-[0.03em] font-['Google_Sans']">
+        <span className="inline-block mt-1 text-white text-xs font-semibold px-3 py-0.5 rounded-full bg-linear-to-r from-blue-500 to-green-500 tracking-[0.03em] font-['Google_Sans']">
           {member.title}
         </span>
       </div>
 
       <div
-        className="w-full h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent"
+        className="w-full h-px bg-linear-to-r from-transparent via-gray-200 to-transparent"
         aria-hidden="true"
       />
 
       <div className="flex items-center gap-2 w-full group/email">
         <svg
-          className="w-3.5 h-3.5 text-gray-400 group-hover/email:text-blue-500 transition-colors flex-shrink-0"
+          className="w-3.5 h-3.5 text-gray-400 group-hover/email:text-blue-500 transition-colors shrink-0"
           fill="none"
           stroke="currentColor"
           strokeWidth="1.8"
